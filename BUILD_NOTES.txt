@@ -1,0 +1,7 @@
+Package: com.notebythiri.app
+App: Note by Thiri
+Min Android: 8.0 (API 26)
+Target SDK: 32
+Device target: HONOR Pad V9 (Android / MagicOS)
+
+Security: Overlay permission is granted by the user in Android Settings. The app does not request internet, contacts, microphone, camera, or storage permissions.
